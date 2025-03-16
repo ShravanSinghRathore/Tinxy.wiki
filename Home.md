@@ -1,0 +1,1 @@
+List of Tinxy Device Vulnerabilites Reports- [Shravan Singh ](https://www.linkedin.com/in/shrrra1/)
